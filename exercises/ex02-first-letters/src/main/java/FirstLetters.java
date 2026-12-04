@@ -10,7 +10,6 @@ public class FirstLetters {
 
     public static void main(String[] args) {
         String phrase = "Idol Long Oolong Vertical Europe University Toyota";
-        // Should print ILOVEUT once firstLetters is implemented.
         System.out.println("First letters of \"" + phrase + "\": " + firstLetters(phrase));
     }
 
@@ -25,7 +24,14 @@ public class FirstLetters {
      * @return the first character of each word, concatenated
      */
     public static String firstLetters(String words) {
-        // TODO: complete
-        return "";
+        StringBuilder result = new StringBuilder();
+
+        String[] wordArray = words.split(" ");
+
+        for (String word : wordArray) {
+            result.append(word.charAt(0));
+        }
+
+        return result.toString();
     }
 }
